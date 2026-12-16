@@ -1,0 +1,11 @@
+{
+  "node": "DeVa-DevOps",
+  "repo": "FacePrintPay/DeVa-DevOps",
+  "docker": "Dockerfile",
+  "vercel": "vercel.json",
+  "notebook": "notebooks/DeVa-DevOps_aios.ipynb",
+  "canvas": "canvas.html",
+  "sponsorship": "sponsorship.html",
+  "files": 29,
+  "ts": "2026-12-16T12:58:17Z"
+}

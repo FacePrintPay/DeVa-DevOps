@@ -1,17 +1,13 @@
 # DeVa-DevOps
 
-- CHANGELOG.md
-- LICENSE.md
-- setup.py
-- vercel.json
-- .aios/blueprint.md
-- .aios/manifest.json
-- django_dyn_api/__init__.py
-- django_dyn_api/admin.py
-- django_dyn_api/apps.py
-- django_dyn_api/helpers.py
-- django_dyn_api/tests.py
-- django_dyn_api/urls.py
-- django_dyn_api/views.py
-- prompts/aios_core.md
-- scripts/aios_bootstrap.sh
+**Sovereign AIOS Node** • `FacePrintPay/DeVa-DevOps` • License: `Apache-2.0`
+
+## Sovereign AIOS Vertical Integration
+- **Layer:** `LAYER_2_DOMAIN_ENGINES` — Backend compute, FastAPI microservice & sovereign engine.
+- **Connected Obsidian WebView:** [Open Obsidian Vault WebView](https://github.io?node=DeVa-DevOps&repo=FacePrintPay/DeVa-DevOps)
+- **Full System Graph (`graph_data.json.gz`):** [Open C25 Graph Viewer](https://github.io?node=DeVa-DevOps&repo=FacePrintPay/DeVa-DevOps)
+- **Chained Entrypoint:** `./entrypoint_chain.sh` (`schema.sql` -> `app.py` -> `index.html`)
+- **Assets:** `canvas.html` | `sponsorship.html` | `notebooks/DeVa-DevOps_aios.ipynb` | `Dockerfile` | `vercel.json`
+
+## Verified Codebase Stack (29 Files)
+`{"Python": 8, "HTML": 4, "SQL": 1, "Shell": 1}`
