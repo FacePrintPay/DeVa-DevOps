@@ -1,0 +1,25 @@
+{
+  "repo": "FacePrintPay/DeVa-DevOps",
+  "stack": [
+    ".py(8)",
+    ".html(6)",
+    ".md(5)",
+    ".json(4)"
+  ],
+  "what_it_does": "DeVa (DevOps Virtual Assistant) \u2013 A biometric-first DevOps plugin that lets you push, pull, and manage Git repos directly from IDEs, Termux, or LLM-assisted dev tools using your fingerprint. Fast, secure, and simple\u2014your fingerprint is your key.",
+  "file_count": 41,
+  "gh_pages_url": "https://faceprintpay.github.io/DeVa-DevOps/",
+  "total_recall_matches": [
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/DeVa-DevOps/CHANGELOG.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/DeVa-DevOps/LICENSE.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/DeVa-DevOps/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/constellation25/repos/DeVa-DevOps/CHANGELOG.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/constellation25/repos/DeVa-DevOps/LICENSE.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/constellation25/repos/DeVa-DevOps/README.md",
+    "recovered://ALL-FILES/termux_home/constellation25.v1/repos/DeVa-DevOps/CHANGELOG.md",
+    "recovered://ALL-FILES/termux_home/constellation25.v1/repos/DeVa-DevOps/LICENSE.md",
+    "recovered://ALL-FILES/termux_home/constellation25.v1/repos/DeVa-DevOps/README.md",
+    "recovered://ALL-FILES/termux_home/github_sync/DeVa-DevOps/CHANGELOG.md"
+  ],
+  "synced_at": "2026-12-21T21:23:21.798680"
+}
